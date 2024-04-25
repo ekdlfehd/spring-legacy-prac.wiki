@@ -1,1 +1,1 @@
-Welcome to the spring-legacy-prac wiki!
+Welcome to the shop wiki!
